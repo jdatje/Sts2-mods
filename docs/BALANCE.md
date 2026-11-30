@@ -60,26 +60,21 @@ ShoulderCharge (Common), Crumble (Common), Quarry (Common), Reinforce (Common), 
 
 ## CardSharp
 
-26 simple cards scored, 42 to judge manually.
+21 simple cards scored, 46 to judge manually.
 
 | Card | Rarity | Cost | Value | Expected | Index | Verdict |
 |---|---|---|---|---|---|---|
 | FakeOut | Rare | 2 | 15.0 | 27.2 | 0.55 | weak |
 | DealIn | Common | 0 | 4.0 | 7.1 | 0.56 | weak |
 | QuickDraw | Common | 0 | 4.0 | 7.1 | 0.56 | weak |
-| MarkedCards | Uncommon | 1 | 10.8 | 13.6 | 0.79 | below |
 | Flick | Common | 1 | 9.0 | 11.1 | 0.81 | below |
 | DefendSharp | Basic | 1 | 6.0 | 7.1 | 0.85 | below |
 | StrikeSharp | Basic | 1 | 6.0 | 7.1 | 0.85 | below |
-| Bluff | Common | 1 | 9.6 | 11.1 | 0.87 | below |
 | Tell | Uncommon | 0 | 8.5 | 9.7 | 0.88 | below |
 | Hustle | Uncommon | 1 | 12.0 | 13.6 | 0.88 | on curve |
 | Showboat | Uncommon | 1 | 12.0 | 13.6 | 0.88 | on curve |
 | SuckerBet | Uncommon | 1 | 12.0 | 13.6 | 0.88 | on curve |
 | PokerChips | Uncommon | 0 | 7.2 | 8.2 | 0.88 | on curve |
-| DoubleTap | Common | 1 | 10.0 | 11.1 | 0.90 | on curve |
-| Insurance | Uncommon | 2 | 20.4 | 21.5 | 0.95 | on curve |
-| PokerFace | Common | 2 | 18.0 | 19.0 | 0.95 | on curve |
 | BadBeat | Common | 1 | 10.8 | 11.1 | 0.97 | on curve |
 | BluffCall | Uncommon | 1 | 13.5 | 13.6 | 0.99 | on curve |
 | BigBlind | Rare | 2 | 27.0 | 27.2 | 0.99 | on curve |
@@ -93,7 +88,7 @@ ShoulderCharge (Common), Crumble (Common), Quarry (Common), Reinforce (Common), 
 
 <details><summary>Judge manually</summary>
 
-HoleCard (Common), Lowball (Common), PocketPair (Common), ChipStack (Common), AnteUp (Common), Snap (Common), ReadTheTable (Common), WildCard (Uncommon), Reraise (Uncommon), CourtCard (Uncommon), PairUp (Uncommon), NextInLine (Uncommon), FlushOut (Uncommon), DoubleOrNothing (Uncommon), CashOut (Uncommon), ShuffleTracking (Uncommon), AceUpTheSleeve (Uncommon), RoyalGuard (Uncommon), Kitty (Uncommon), ChipIn (Uncommon), RoyalFlush (Rare), Jackpot (Rare), DeadMansHand (Rare), Reshuffle (Rare), MarkedAces (Rare), HighSociety (Rare), FinalHand (Rare), AllOrNothing (Rare), Blackjack (Rare), LastCard (Rare), RaiseTheStakes (Rare), SharedFortune (Rare), CutTheDeck (Basic), CardTrick (Common), SleightOfHand (Common), DoubleDown (Uncommon), Fold (Uncommon), Call (Uncommon), ColdDeck (Uncommon), StackTheDeck (Uncommon), SharedPot (Uncommon), AllIn (Rare)
+HoleCard (Common), Lowball (Common), PocketPair (Common), ChipStack (Common), AnteUp (Common), Snap (Common), ReadTheTable (Common), WildCard (Uncommon), Reraise (Uncommon), CourtCard (Uncommon), PairUp (Uncommon), NextInLine (Uncommon), FlushOut (Uncommon), DoubleOrNothing (Uncommon), CashOut (Uncommon), ShuffleTracking (Uncommon), AceUpTheSleeve (Uncommon), RoyalGuard (Uncommon), Kitty (Uncommon), ChipIn (Uncommon), RoyalFlush (Rare), Jackpot (Rare), DeadMansHand (Rare), Reshuffle (Rare), MarkedAces (Rare), HighSociety (Rare), FinalHand (Rare), Blackjack (Rare), LastCard (Rare), RaiseTheStakes (Rare), SharedFortune (Rare), CutTheDeck (Basic), CardTrick (Common), SleightOfHand (Common), DoubleDown (Uncommon), Fold (Uncommon), Call (Uncommon), ColdDeck (Uncommon), StackTheDeck (Uncommon), SharedPot (Uncommon), AllIn (Rare), SpadeWork (Common), ColourMatch (Common), NextCard (Common), Ladder (Uncommon), Broadway (Rare)
 
 </details>
 
@@ -153,5 +148,41 @@ Ditty (Common), BassLine (Common), SharpNote (Common), TauntingTune (Common), Ch
 <details><summary>Judge manually</summary>
 
 WaitForIt (Uncommon), LongFlight (Uncommon), SharedQuarry (Uncommon), DiveBomb (Uncommon), CastOff (Uncommon), WindReading (Uncommon), TalonRake (Uncommon), Bate (Uncommon), HawkEye (Uncommon), Wingover (Uncommon), HackBack (Uncommon), QuarryMark (Uncommon), Apex (Rare), Murmuration (Rare), GrandCast (Rare), Rapture (Rare), NightFlight (Rare), HoodAndJess (Rare), Trophy (Rare), LastLight (Rare), Whistle (Basic), JessStrike (Common), GauntletGuard (Common), SendAfield (Common), LoneHunter (Common), Lure (Common), FetchCard (Common), FeatherStep (Common), Hooded (Common), GloveBash (Common), FieldRations (Common), HawkCall (Common), Brace (Common), FlushOut (Common), MewsCleanup (Common), TiercelFeint (Common), Bells (Common), CreanceLine (Common), OpenCountry (Common)
+
+</details>
+
+## Count
+
+23 simple cards scored, 33 to judge manually.
+
+| Card | Rarity | Cost | Value | Expected | Index | Verdict |
+|---|---|---|---|---|---|---|
+| BatSwarm | Common | 1 | 0.0 | 11.1 | 0.00 | weak |
+| SanguineRite | Uncommon | 1 | 0.0 | 16.6 | 0.00 | weak |
+| ThousandFangs | Rare | 1 | 2.0 | 16.3 | 0.12 | weak |
+| FlurryOfFangs | Common | 1 | 2.0 | 11.1 | 0.18 | weak |
+| Frenzy | Uncommon | 2 | 4.0 | 21.5 | 0.19 | weak |
+| Massacre | Rare | 3 | 10.5 | 36.0 | 0.29 | weak |
+| BecomeMist | Rare | 3 | 15.0 | 39.0 | 0.38 | weak |
+| Rend | Common | 1 | 5.0 | 11.1 | 0.45 | weak |
+| DarkGift | Uncommon | 1 | 8.0 | 13.6 | 0.59 | weak |
+| Bloodboil | Uncommon | 1 | 10.5 | 13.6 | 0.77 | below |
+| StrikeCount | Basic | 1 | 6.0 | 7.1 | 0.85 | below |
+| ClawSweep | Common | 1 | 10.5 | 11.1 | 0.95 | on curve |
+| MistStep | Common | 1 | 10.8 | 11.1 | 0.97 | on curve |
+| OpenWound | Common | 0 | 7.0 | 7.1 | 0.98 | on curve |
+| Hypnotize | Uncommon | 1 | 13.5 | 13.6 | 0.99 | on curve |
+| Hunger | Common | 0 | 8.0 | 7.1 | 1.13 | above |
+| Pounce | Common | 1 | 12.5 | 11.1 | 1.13 | above |
+| Dread | Common | 1 | 13.0 | 11.1 | 1.17 | above |
+| Glamour | Common | 0 | 8.5 | 7.1 | 1.20 | above |
+| NightTerror | Rare | 2 | 30.0 | 24.2 | 1.24 | above |
+| Mesmerize | Basic | 1 | 9.0 | 7.1 | 1.27 | above |
+| Midnight | Rare | 0 | 22.0 | 15.3 | 1.44 | too strong? |
+| BloodPrice | Common | 0 | 12.0 | 7.1 | 1.69 | too strong? |
+
+<details><summary>Judge manually</summary>
+
+Exsanguinate (Uncommon), OpenVein (Uncommon), Bloodrush (Uncommon), Reap (Uncommon), CrimsonFang (Uncommon), FinalEmbrace (Uncommon), SerratedClaws (Uncommon), ThrillOfTheHunt (Uncommon), MistForm (Uncommon), Sacrament (Uncommon), CrimsonVeil (Uncommon), SeekPrey (Uncommon), CoffinRest (Uncommon), BloodTithe (Uncommon), Enthrall (Uncommon), Bite (Basic), Siphon (Common), Lacerate (Common), Nightstalk (Common), Gorge (Common), Sip (Common), Crunch (Common), Shroud (Common), Transfusion (Common), ScentOfBlood (Common), BloodOffering (Common), VampiricEmbrace (Rare), BurstVeins (Rare), BloodiedFury (Rare), Kinship (Rare), CrimsonTide (Rare), Bloodlust (Rare), CrimsonRebirth (Rare)
 
 </details>

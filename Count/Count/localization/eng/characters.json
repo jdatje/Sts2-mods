@@ -1,0 +1,16 @@
+{
+  "COUNT-THE_COUNT.title": "The Count",
+  "COUNT-THE_COUNT.titleObject": "The Count",
+  "COUNT-THE_COUNT.description": "An ancient vampire who never blocks.\nHis attacks heal him through [gold]Lifesteal[/gold]; what he can't heal becomes [gold]Blood[/gold].",
+  "COUNT-THE_COUNT.pronounSubject": "he",
+  "COUNT-THE_COUNT.pronounObject": "him",
+  "COUNT-THE_COUNT.pronounPossessive": "his",
+  "COUNT-THE_COUNT.possessiveAdjective": "his",
+  "COUNT-THE_COUNT.goldMonologue": "[sine]Gold. How... quaint.[/sine]",
+  "COUNT-THE_COUNT.eventDeathPrevention": "I have died... before...",
+  "COUNT-THE_COUNT.aromaPrinciple": "[sine][gold]The night is long, and I am hungry.[/gold][/sine]",
+  "COUNT-THE_COUNT.cardsModifierTitle": "Count Cards",
+  "COUNT-THE_COUNT.cardsModifierDescription": "Count cards will now appear in rewards and shops.",
+  "COUNT-THE_COUNT.banter.alive.endTurnPing": "Patience. The night is young.",
+  "COUNT-THE_COUNT.banter.dead.endTurnPing": "..."
+}

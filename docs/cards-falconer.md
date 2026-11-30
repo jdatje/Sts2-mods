@@ -77,7 +77,7 @@
 | Last Light | Attack | 3 | Deal 25 damage. Alone: hit ALL enemies instead. |
 | Bond of the Hunt | Power | 1 | At the start of your turn, if Perched, gain 2 Vigor. |
 | Lone Wolf | Power | 1 | At the start of your turn, if Alone, gain 1 energy. |
-| Falconer's Pact | Power | 2 | Whenever the falcon returns, draw 1 and gain 1 energy. |
+| Falconer's Pact | Power | 2 | Whenever the falcon returns, draw 1 card and gain 1 energy. |
 | Gyrfalcon | Power | 2 | Hunt deals 4 more damage and hits twice. |
 | Sky Sovereign | Power | 2 | Errands resolve twice. |
 | Wild Heart | Power | 2 | Damage from Errands also gives you that much Block. |

@@ -1,0 +1,12 @@
+{
+  "COUNT-LIFESTEAL.title": "Lifesteal",
+  "COUNT-LIFESTEAL.description": "Whenever your attack deals unblocked damage, heal this much per hit. You can't heal above the HP you started the combat with; the rest becomes [gold]Blood[/gold].",
+  "COUNT-BLOOD.title": "Blood",
+  "COUNT-BLOOD.description": "What [gold]Lifesteal[/gold] couldn't heal. Cards spend it. Max 20. Gone after combat.",
+  "COUNT-BLEED.title": "Bleed",
+  "COUNT-BLEED.description": "At the start of the enemies' turn, deals its amount as damage and triggers your [gold]Lifesteal[/gold] once, then goes down by 1.",
+  "COUNT-WOUNDED.title": "Wounded",
+  "COUNT-WOUNDED.description": "At or below half your Max HP.",
+  "COUNT-BAT.title": "Bat",
+  "COUNT-BAT.description": "A 0-cost attack that deals 3 damage and Exhausts."
+}
