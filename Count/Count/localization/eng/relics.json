@@ -1,0 +1,17 @@
+{
+  "COUNT-FANGS.title": "Fangs",
+  "COUNT-FANGS.description": "At the start of each combat, gain 1 [gold]Lifesteal[/gold].",
+  "COUNT-FANGS.flavor": "Older than the castle. Still sharp.",
+  "COUNT-ELDER_FANGS.title": "Elder Fangs",
+  "COUNT-ELDER_FANGS.description": "At the start of each combat, gain 2 [gold]Lifesteal[/gold] and 5 [gold]Blood[/gold].",
+  "COUNT-ELDER_FANGS.flavor": "Centuries of hunger, polished to a shine.",
+  "COUNT-CRIMSON_CHALICE.title": "Crimson Chalice",
+  "COUNT-CRIMSON_CHALICE.description": "At the start of each combat, gain [blue]4[/blue] [gold]Blood[/gold].",
+  "COUNT-CRIMSON_CHALICE.flavor": "Never quite empty.",
+  "COUNT-BONE_GOBLET.title": "Bone Goblet",
+  "COUNT-BONE_GOBLET.description": "The first time each combat you become [gold]Wounded[/gold], gain [blue]1[/blue] energy and draw [blue]2[/blue] cards.",
+  "COUNT-BONE_GOBLET.flavor": "Drink deep when it hurts most.",
+  "COUNT-COUNTS_SIGNET.title": "Count's Signet",
+  "COUNT-COUNTS_SIGNET.description": "Whenever you apply [gold]Bleed[/gold], apply [blue]1[/blue] more.",
+  "COUNT-COUNTS_SIGNET.flavor": "The family crest: a bat over a broken heart."
+}
