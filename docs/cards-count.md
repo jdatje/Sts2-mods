@@ -16,12 +16,12 @@
 |---|---|---|---|
 | Blood Price | Attack | 0 | Lose 4 HP. Deal 12 damage. |
 | Sip | Attack | 0 | Deal 3 damage. Gain 2 Blood. |
-| Claw Sweep | Attack | 1 | Deal 4 damage to ALL enemies. |
+| Claw Sweep | Attack | 1 | Deal 7 damage to ALL enemies. |
 | Flurry of Fangs | Attack | 1 | Deal 2 damage 4 times. |
 | Lacerate | Attack | 1 | Deal 5 damage. Apply 3 Bleed. |
 | Nightstalk | Attack | 1 | Deal 7 damage. Wounded: deal it twice. |
 | Pounce | Attack | 1 | Deal 8 damage. Apply 1 Vulnerable. |
-| Rend | Attack | 1 | Deal 4 damage twice. |
+| Rend | Attack | 1 | Deal 5 damage twice. |
 | Crunch | Attack | 2 | Deal 14 damage. Wounded: deal 6 more. |
 | Gorge | Attack | 2 | Deal 12 damage. Gain 4 Blood. |
 | Siphon | Attack | 2 | Deal 10 damage. Heal half the damage that got through. |
@@ -31,7 +31,7 @@
 | Open Wound | Skill | 0 | Lose 3 HP. Gain 1 Energy. |
 | Bat Swarm | Skill | 1 | Add 3 Bats to your hand. |
 | Dread | Skill | 1 | Apply 1 Weak and 1 Vulnerable. Draw 1 card. |
-| Mist Step | Skill | 1 | Apply 1 Weak to ALL enemies. |
+| Mist Step | Skill | 1 | Apply 1 Weak to ALL enemies. Draw 1 card. |
 | Scent of Blood | Skill | 1 | Apply 5 Bleed. |
 | Shroud | Skill | 1 | Gain 6 Blood. Draw 1 card. |
 | Transfusion | Skill | 1 | Spend all your Blood. The chosen player gains that much Block. |
@@ -47,7 +47,7 @@
 | Open Vein | Attack | 1 | Deal 4 damage. Double the enemy's Bleed. |
 | Serrated Claws | Attack | 1 | Deal 3 damage twice. Apply 4 Bleed. |
 | Exsanguinate | Attack | 2 | Deal 2 damage for each Blood you have, then spend all your Blood. |
-| Frenzy | Attack | 2 | Deal 3 damage 5 times. |
+| Frenzy | Attack | 2 | Deal 4 damage 5 times. |
 | Reap | Attack | 2 | Deal 8 damage to ALL enemies. Gain 2 Blood for each enemy hit. |
 | Final Embrace | Attack | 3 | Deal 24 damage. If this kills, gain 10 Blood. |
 | Blood Reserve | Power | 1 | Your max Blood is 10 higher. At the start of your turn, gain 2 Blood. |
@@ -63,7 +63,7 @@
 | Blood Tithe | Skill | 0 | Spend 5 Blood: gain 1 Energy and draw 1 card. |
 | Seek Prey | Skill | 0 | Draw 2 cards. Apply 2 Bleed. |
 | Crimson Veil | Skill | 1 | Spend up to 8 Blood. Gain that much Block. |
-| Dark Gift | Skill | 1 | The chosen player gains 6 Vigor. |
+| Dark Gift | Skill | 1 | The chosen player gains 8 Vigor. |
 | Hypnotize | Skill | 1 | Apply 2 Weak to ALL enemies. |
 | Sacrament | Skill | 1 | Lose 6 HP. Gain 10 Blood. |
 | Sanguine Rite | Skill | 1 | Double your Blood. *Exhaust.* |
@@ -80,7 +80,7 @@
 | Burst Veins | Attack | 2 | Remove all Bleed from an enemy. Deal 3 damage for each Bleed removed. |
 | Night Terror | Attack | 2 | Deal 12 damage. Apply 2 Weak and 2 Vulnerable. |
 | Vampiric Embrace | Attack | 2 | Deal 10 damage. Gain 1 Lifesteal. *Exhaust.* |
-| Massacre | Attack | 3 | Deal 5 damage to ALL enemies 3 times. |
+| Massacre | Attack | 3 | Deal 7 damage to ALL enemies 3 times. |
 | Blood Bond | Power | 1 | Whenever any player loses HP, gain that much Blood. |
 | Blood Engine | Power | 1 | Whenever you spend Blood, draw 1 card (3 times per turn). |
 | Exquisite Pain | Power | 1 | Whenever you lose HP from one of your cards, gain 3 Blood. |
