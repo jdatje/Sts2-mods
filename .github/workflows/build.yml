@@ -60,6 +60,8 @@ jobs:
           git -C /tmp/uploader checkout -q d7b7e6b16c413d5a124f474f9e5104ef01f76ab1
           dotnet publish /tmp/uploader/ModUploader.csproj -c Release -r win-x64 --self-contained true -o /tmp/kit/ModUploader
           rm -f /tmp/kit/ModUploader/*.pdb
+          # Single-file publish bundles steam_api64.dll into the exe, where Steamworks.NET can't load it: put it next to the exe.
+          cp /tmp/uploader/steam/steam_api64.dll /tmp/kit/ModUploader/
           cp -r workshop/Golem workshop/CardSharp workshop/Bard workshop/Falconer workshop/Count /tmp/kit/
           for M in Golem CardSharp Bard Falconer Count; do
             printf '@echo off\r\nrem Steam must be running and logged in.\r\ncd /d "%%~dp0"\r\nModUploader\\ModUploader.exe upload -w %s\r\npause\r\n' "$M" > /tmp/kit/upload-$M.bat
