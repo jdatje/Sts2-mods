@@ -2,7 +2,7 @@
   "title": "The Count (character)",
   "description": "[h2]The Count: a new playable character[/h2]\nAn ancient vampire who never blocks. His attacks heal him through [b]Lifesteal[/b]; healing past the HP he started the fight with becomes [b]Blood[/b] to spend. Make enemies [b]Bleed[/b], swarm them with [b]Bats[/b], and grow stronger when [b]Wounded[/b]. Co-op cards share Blood, Vigor and Lifesteal with your ally.\n\nHP 72. Starting relic: Fangs. 75 cards.\n\n[h3]Good to know[/h3]\n[list]\n[*]Changes gameplay: everyone in a multiplayer lobby needs the same version.\n[*]Requires BaseLib (subscribed automatically as a required item).\n[*]Personal fan project, not affiliated with Mega Crit.\n[/list]",
   "visibility": "friends_only",
-  "changeNote": "v0.1.0: first version of The Count.",
+  "changeNote": "v0.1.1: fix the character select icon and images (The Count could not be selected).",
   "tags": [],
   "dependencies": [
     3737335127

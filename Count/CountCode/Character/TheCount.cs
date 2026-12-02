@@ -50,16 +50,16 @@ public class TheCount : PlaceholderCharacterModel
             return icon;
         }
     }
-    public override string CustomIconTexturePath => "character_icon_falconer.png".CharacterUiPath();
-    public override string CustomCharacterSelectIconPath => "char_select_falconer.png".CharacterUiPath();
+    public override string CustomIconTexturePath => "character_icon_count.png".CharacterUiPath();
+    public override string CustomCharacterSelectIconPath => "char_select_count.png".CharacterUiPath();
     public override string CustomCharacterSelectLockedIconPath => "char_select_falconer_locked.png".CharacterUiPath();
-    public override string CustomMapMarkerPath => "map_marker_falconer.png".CharacterUiPath();
+    public override string CustomMapMarkerPath => "map_marker_count.png".CharacterUiPath();
 
     // In-combat body: a single painted image (transparent PNG). BaseLib builds the hitbox from the image size.
     public override NCreatureVisuals? CreateCustomVisuals() =>
-        NodeFactory<NCreatureVisuals>.CreateFromResource("combat_falconer.png".CharacterUiPath());
+        NodeFactory<NCreatureVisuals>.CreateFromResource("combat_count.png".CharacterUiPath());
 
     // Character select backdrop (full screen, like the base characters).
-    public override string CustomCharacterSelectBg => MainFile.ResPath + "/scenes/char_select_bg_falconer.tscn";
-    public override string CustomMerchantAnimPath => MainFile.ResPath + "/scenes/merchant_falconer.tscn";
+    public override string CustomCharacterSelectBg => MainFile.ResPath + "/scenes/char_select_bg_count.tscn";
+    public override string CustomMerchantAnimPath => MainFile.ResPath + "/scenes/merchant_count.tscn";
 }
