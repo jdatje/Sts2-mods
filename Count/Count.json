@@ -3,7 +3,7 @@
   "name": "The Count",
   "author": "Jeroen & Gregor",
   "description": "A new character: a vampire with no Block. His attacks heal him through Lifesteal; what he can't heal becomes Blood to spend. Built for co-op.",
-  "version": "v0.1.1",
+  "version": "v0.1.2",
   "min_game_version": "0.107.0",
   "has_pck": true,
   "has_dll": true,

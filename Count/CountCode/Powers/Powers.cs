@@ -176,7 +176,7 @@ public sealed class PainFeedsPower : SimpleCountPower
     public override async Task AfterDamageReceived(PlayerChoiceContext ctx, Creature target, DamageResult result,
         ValueProp props, Creature? dealer, CardModel? cardSource)
     {
-        if (target != Owner || dealer != Owner || cardSource == null || result.UnblockedDamage <= 0) return;
+        if (target != Owner || cardSource?.Owner?.Creature != Owner || result.UnblockedDamage <= 0) return;
         Flash();
         await CountCmd.GainStrength(ctx, Owner, Amount);
     }
@@ -274,7 +274,7 @@ public sealed class ExquisitePainPower : SimpleCountPower
     public override async Task AfterDamageReceived(PlayerChoiceContext ctx, Creature target, DamageResult result,
         ValueProp props, Creature? dealer, CardModel? cardSource)
     {
-        if (target != Owner || dealer != Owner || cardSource == null || result.UnblockedDamage <= 0) return;
+        if (target != Owner || cardSource?.Owner?.Creature != Owner || result.UnblockedDamage <= 0) return;
         Flash();
         await CountCmd.GainBlood(ctx, Owner, Amount);
     }

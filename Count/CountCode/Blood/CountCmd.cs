@@ -126,9 +126,15 @@ public static class CountCmd
     }
 
     /// <summary>The Count hurts himself (Blood Price, Hunger...): unblockable, unpowered HP loss.</summary>
-    public static Task LoseHp(PlayerChoiceContext ctx, Creature c, int amount, CardModel? source) =>
-        amount <= 0 ? Task.CompletedTask
-            : CreatureCmd.Damage(ctx, c, amount, ValueProp.Unblockable | ValueProp.Unpowered, c, source);
+    /// <remarks>Same call as the other mods' (Golem, Card Sharp) LoseHp: the card overload with DamageProps.cardHpLoss.
+    /// Passing the Count as the dealer of damage to himself made the card hang (Blood Price stuck on screen).</remarks>
+    public static Task LoseHp(PlayerChoiceContext ctx, Creature c, int amount, CardModel? source)
+    {
+        if (amount <= 0) return Task.CompletedTask;
+        return source != null
+            ? CreatureCmd.Damage(ctx, c, amount, DamageProps.cardHpLoss, source)
+            : CreatureCmd.Damage(ctx, c, amount, ValueProp.Unblockable | ValueProp.Unpowered, (Creature?)null, null);
+    }
 
     /// <summary>Count damage results: (unblocked total, hits that got through).</summary>
     public static (int total, int hits) Unblocked(IEnumerable<DamageResult> results)
